@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Blog</title>
+    <link rel="stylesheet" href="./styles/style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-moon"></i>
+                <span>Blog</span>
+            </div>
+            <button class="add-post-btn" id="show-form-btn">
+                <i class="fas fa-plus"></i> New Post
+            </button>
+        </header>
+
+        <div class="blog-form" id="blog-form">
+            <h2 class="form-title"><i class="fas fa-pencil-alt"></i> Create New Post</h2>
+            <div class="form-group">
+                <label for="post-title">Title</label>
+                <input type="text" id="post-title" class="form-control" placeholder="Enter post title">
+            </div>
+            <div class="form-group">
+                <label for="post-content">Content</label>
+                <textarea id="post-content" class="form-control"
+                    placeholder="Write your post content here..."></textarea>
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-secondary" id="cancel-btn">Cancel</button>
+                <button class="btn btn-primary" id="publish-btn">Publish</button>
+            </div>
+        </div>
+
+        <div class="blog-posts" id="blog-posts">
+            <!-- Blog posts will be added here dynamically -->
+            <div class="empty-state" id="empty-state">
+                <i class="fas fa-file-alt"></i>
+                <p>No blog posts yet</p>
+                <p>Click the "New Post" button to create your first blog post!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Expanded View -->
+    <div class="expanded-view" id="expanded-view">
+        <div class="expanded-container">
+            <div class="expanded-header">
+                <h2 class="expanded-title" id="expanded-title"></h2>
+                <button class="close-expanded" id="close-expanded">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="expanded-date" id="expanded-date"></div>
+            <div class="expanded-content" id="expanded-content"></div>
+            <button class="back-btn" id="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Posts
+            </button>
+        </div>
+    </div>
+
+    <script src='./scripts/script.js'>
+
+    </script>
+</body>
+
+</html>
